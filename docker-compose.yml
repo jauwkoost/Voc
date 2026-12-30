@@ -1,0 +1,15 @@
+name: heldenvandevoc
+services:
+  site:
+    build: .
+    container_name: heldenvandevoc
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${SITE_POORT:-8130}:3000"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - berichten:/data
+volumes:
+  berichten:

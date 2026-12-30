@@ -1,0 +1,19 @@
+{
+  "name": "heldenvandevoc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "test": "node build.mjs && node test.mjs"
+  },
+  "dependencies": { "nodemailer": "^7.0.0" },
+  "devDependencies": {
+    "@fontsource/alegreya-sans": "6.0.1",
+    "@fontsource/im-fell-double-pica": "6.0.0",
+    "d3-geo": "^3.1.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}
